@@ -1,40 +1,67 @@
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+
+This project involves building a hardware-accelerated MNIST image recognition system on the Zybo Z7 board, 
+which features the Zynq-7000 SoC - a versatile platform combining ARM Cortex-A9 processing with FPGA fabric. 
+The project aims to leverage the embedded Linux environment on the ARM processor to handle software tasks, 
+such as data handling and user interface, and offload computationally intensive operations, 
+like the neural network's layers, to the FPGA for accelerated performance.
+
+I am also going to synthesize hardware for some peripherals, for example MIPI CSI-2 bus,
+HDMI output, AXI bus/interconnect, LED's, switches, etc.
+
+By implementing the neural network model in the programmable logic, this project explores efficient data 
+processing and hardware-software co-design, resulting in a responsive and optimized image recognition 
+system capable of accurately identifying handwritten digits from the MNIST dataset in real-time.
+
+My goal is to show that even such an outdated hardware platform as Zybo Z7 can still perform inference
+in the microsecond range.
+
+Additionally I plan to use relatively new version of Xilinx Vivado (2022.1), because most tutrials available online
+feature older versions (2017.x - 2018.x) and are no longer relevant.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+
+Yocto with several custom layers as well as Python build scripts (Petalinux) will be used as a build system 
+for the project.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+*TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).*
+
+Hardware will be sourced by myself.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+*TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.*
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+
+This project will utilize general knowledge of Linux (bot application and kernel level), understanding of Yocto build system as well as dynamic LKM support in order to create required hardware and software for the project.
+
+None of the code from ECEA Embedded Linux Courses will be reused.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+*TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.*
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+
+I do not plan to reuse any coursework for completing this project.
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+*TBD: Modify the content below:*
 
-ApplicationX code will be hosted in in a repository at [TBD]
+*Buildroot or Yocto Repository will be hosted at [TBD]*
 
-We request X additional repositories for application Y and Z.
+*ApplicationX code will be hosted in in a repository at [TBD]*
 
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+*We request X additional repositories for application Y and Z.*
 
 # Team project members:
-TBD: list members. List high level role in the project for each member
+
+ - kodachi77 - Scrum Master, Product Owner and Development Team
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
+Project schedule can be found here: [here](Final-Project-Assignment-Schedule.md).
