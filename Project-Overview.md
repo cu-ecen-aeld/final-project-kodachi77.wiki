@@ -103,4 +103,4 @@ Vivado IP VHDL library will be located at https://github.com/kodachi77/vivado-li
 
 # Schedule Page
 
-Project schedule can be found here: [here](https://github.com/cu-ecen-aeld/final-project-kodachi77/wiki/Project-Overview).
+Project schedule can be found here: [here](Final-Project-Assignment-Schedule).
