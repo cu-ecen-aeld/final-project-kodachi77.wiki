@@ -19,13 +19,13 @@ Please use these status icons for the status column:
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_plus_sign:  | kodachi77      | [Create Hardware For "Full" Zybo-Z7-20 system](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/1) |
 | Sprint 1     | :x:		        | kodachi77     | [Create Linux distribution for "Full" Zybo-Z7-20 system](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/2) |
-| Sprint 1    | :heavy_plus_sign:        | kodachi77     | [Research FPGA-optimized networks and pick architecture](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/3) |
+| Sprint 1    | :heavy_plus_sign:        | kodachi77     | [Research FPGA-optimized networks and pick NN architecture](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/3) |
 | Sprint 1 | :x: | kodachi77 | [Modify Digilent Vivado library to support Vivado 2022.1](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/6) |
 | Sprint 2     | :x:       | kodachi77     | [Train NN and run it through FINN compiler](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/4) |
 | Sprint 2     | :x:       | kodachi77     | [Add support of Zybo-Z7 to FINN compiler](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/5) |
 | Sprint 3 | :x: | kodachi77 | [Add Zybo-Z7 support to PYNQ project](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/7) |
 | Sprint 3     | :x:       | kodachi77     | [Test HW-accelerated NN on PYNQ board](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/8) |
-| Sprint 3 | :x: | kodachi77 | TBD |
+| Sprint 3 | :x: | kodachi77 | Write XRT/OpenCL accelerated application that uses HW NN for inference |
 
 
 

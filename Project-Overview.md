@@ -1,13 +1,13 @@
 # Overview
 
-This project involves building a hardware-accelerated MNIST image recognition system on the Zybo-Z7 board, 
+This project involves building a hardware-accelerated image recognition system on the **Zybo-Z7** board, 
 which features the Zynq-7000 SoC - a versatile platform combining ARM Cortex-A9 processing with FPGA fabric. 
 The project aims to leverage the embedded Linux environment on the ARM processor to handle software tasks, 
 such as data handling and user interface, and offload computationally intensive operations, 
 like the neural network's layers, to the FPGA for accelerated performance.
 
 I am also going to synthesize hardware for some peripherals, for example MIPI CSI-2 bus,
-HDMI output, AXI bus/interconnect, LED's, switches, etc.
+HDMI output, AXI bus/interconnect using Vivado-compatible IP's created by Digilent.
 
 By implementing the neural network model in the programmable logic, this project explores efficient data 
 processing and hardware-software co-design, resulting in a responsive and optimized image recognition 
@@ -19,16 +19,18 @@ at the rate of thousands images per second.
 Additionally I plan to use relatively new version of Xilinx Vivado (2022.1), because tutorials available online
 feature older versions (2017.x - 2020.x) and are no longer relevant.
 
+![Zybo Z7 with camera](images/zybo-z7-with-camera.png)
+
 # Target Build System
 
-**Yocto** with several custom layers as well as Python build scripts (**Petalinux** tools from AMD/Xilinx) will be used as a build system 
+**Petalinux** tools from AMD/Xilinx, that in essence is **Yocto** project with several custom layers and Python build scripts, will be used as a build system 
 for the project.
 
-More info on can be found on [AMD website](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/embedded-software/petalinux-sdk.html)
+More info on Petalinux can be found on [AMD website](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/embedded-software/petalinux-sdk.html)
 
 # Hardware Platform
 
-**Zybo Z7-20** development board from Vivado will be used. The Zybo Z7-20 development board by Digilent is a versatile, low-cost platform designed for embedded processing and digital circuit development, especially well-suited for applications like image processing, digital signal processing, and embedded systems projects. Here’s an overview of the main hardware features:
+[Zybo Z7-20](https://digilent.com/reference/programmable-logic/zybo-z7/start) development board from Vivado will be used. The Zybo Z7-20 development board by Digilent is a versatile, low-cost platform designed for embedded processing and digital circuit development, especially well-suited for applications like image processing, digital signal processing, and embedded systems projects. Here’s an overview of the main hardware features:
 
 | Feature                 | Details                                                    |
 | ----------------------- | ---------------------------------------------------------- |
@@ -45,6 +47,8 @@ More info on can be found on [AMD website](https://www.amd.com/en/products/softw
 | GPIO and Expansion      | 4 Pmod Ports, Arduino/ChipKIT header, MIPI CSI-2 interface |
 | LEDs, Buttons, Switches | 4 LEDs, 4 Buttons, 4 Switches                              |
 | Debugging               | USB-JTAG, USB-UART                                         |
+
+[Digilent Pcam 5C](https://digilent.com/shop/pcam-5c-5-mp-fixed-focus-color-camera-module/) will be used as a camera module that is designed around the Omnivision OV5640 5 megapixel (MP) color image sensor. 
 
 Hardware will be sourced by myself.
 
@@ -66,7 +70,7 @@ Apart from common knowledge of main neural network architectures for image recog
 In order to create required hardware and software for the project this project will utilize:
 
 - general knowledge of Linux (both application and kernel level)
-- understanding of Yocto build system
+- understanding of Petalinux/Yocto build system
 - dynamic LKM support (for IODMA driver)
 
 None of the code from ECEA Embedded Linux Courses will be reused.
@@ -75,11 +79,15 @@ None of the code from ECEA Embedded Linux Courses will be reused.
 
 This project will require:
 
-* defining at least 2 hardware configurations (platforms with different devices to allow software emulation) 
-* creating embedded Linux distribution that supports them (U-Boot, custom device tree, ext4 rootfs image)
-* Creating (hopefully) user-space IODMA driver to interact with our hardware implementation of Neural Network
-* Creating custom application to perform inference and throughput tests
+* defining at least 2 hardware configurations (platforms with different peripherals). Two platforms are will be used as follows:
+  * "Full" platform - runs on actual hardware
+  * "Simple" - allows software and hardware emulation
+
+* creating embedded Linux distributions that support these platforms
+* creating (hopefully) user-space IODMA driver to interact with our hardware implementation of neural network
+* creating custom application to perform inference and throughput tests
 * **Nice to have** Use MIPI CSI-2 5Mp camera to capture images for inference
+* Alternatively we will serve images via TCP/IP
 
 # Shared Material
 
