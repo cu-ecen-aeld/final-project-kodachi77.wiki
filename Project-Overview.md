@@ -1,6 +1,6 @@
 # Overview
 
-This project involves building a hardware-accelerated MNIST image recognition system on the Zybo Z7 board, 
+This project involves building a hardware-accelerated MNIST image recognition system on the Zybo-Z7 board, 
 which features the Zynq-7000 SoC - a versatile platform combining ARM Cortex-A9 processing with FPGA fabric. 
 The project aims to leverage the embedded Linux environment on the ARM processor to handle software tasks, 
 such as data handling and user interface, and offload computationally intensive operations, 
@@ -13,36 +13,71 @@ By implementing the neural network model in the programmable logic, this project
 processing and hardware-software co-design, resulting in a responsive and optimized image recognition 
 system capable of accurately identifying handwritten digits from the MNIST dataset in real-time.
 
-My goal is to show that even such an outdated hardware platform as Zybo Z7 can still perform inference
-in the microsecond range.
+My goal is to show that even such an outdated hardware platform as Zybo-Z7 can still perform inference
+at the rate of thousands images per second.
 
-Additionally I plan to use relatively new version of Xilinx Vivado (2022.1), because most tutrials available online
-feature older versions (2017.x - 2018.x) and are no longer relevant.
+Additionally I plan to use relatively new version of Xilinx Vivado (2022.1), because tutorials available online
+feature older versions (2017.x - 2020.x) and are no longer relevant.
 
 # Target Build System
 
-Yocto with several custom layers as well as Python build scripts (Petalinux) will be used as a build system 
+**Yocto** with several custom layers as well as Python build scripts (**Petalinux**) will be used as a build system 
 for the project.
 
 # Hardware Platform
 
-*TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).*
+**Zybo Z7-20** development board from Vivado will be used. The Zybo Z7-20 development board by Digilent is a versatile, low-cost platform designed for embedded processing and digital circuit development, especially well-suited for applications like image processing, digital signal processing, and embedded systems projects. Here’s an overview of the main hardware features:
+
+| Feature                 | Details                                                    |
+| ----------------------- | ---------------------------------------------------------- |
+| SoC                     | Xilinx Zynq-7000 Z-7020                                    |
+| ARM Processor           | Dual-core ARM Cortex-A9 (667MHz)                           |
+| FPGA Logic Slices       | 13.3k                                                      |
+| 6-input LUTs            | 53.2k                                                      |
+| RAM                     | 512 MB DDR3L                                               |
+| Flash                   | 16 MB Quad-SPI                                             |
+| Display Interfaces      | HDMI In/Out                                                |
+| Audio                   | 3.5 mm Audio Jack with I2S codec                           |
+| Networking              | 10/100 Ethernet                                            |
+| USB                     | USB OTG                                                    |
+| GPIO and Expansion      | 4 Pmod Ports, Arduino/ChipKIT header, MIPI CSI-2 interface |
+| LEDs, Buttons, Switches | 4 LEDs, 4 Buttons, 4 Switches                              |
+| Debugging               | USB-JTAG, USB-UART                                         |
 
 Hardware will be sourced by myself.
 
 # Open Source Projects Used
 
-*TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.*
+For this project several open-source projects will be used:
+
+1. **FINN** - Fast, Scalable Quantized Neural Network Inference on FPGAs - https://github.com/Xilinx/finn. I will be using my own fork of this project since it doesn't support Zybo-Z7 board I will be using
+2. **Vivado Library** - Contains IP cores and interface definitions compatible with Xilinx Vivado IP Catalog - https://github.com/digilent/vivado-library. This project is also forked by me to fix synthesis errors and make it Vivado 2022 compatible.
+3. **PyTorch** (see https://pytorch.org/) will be used for Neural network training.
+4. **Brevitas** - PyTorch library for neural network quantization - https://github.com/Xilinx/brevitas
 
 # Previously Discussed Content
 
-This project will utilize general knowledge of Linux (bot application and kernel level), understanding of Yocto build system as well as dynamic LKM support in order to create required hardware and software for the project.
+This project is going to bring together Deep Learning, hardware acceleration and Linux support.
+
+Apart from common knowledge of main neural network architectures for image recognition (FC, variations of CNN, DNN etc) we will use neural network quantization and binarization in order to create effective hardware implementations of our accelerator.
+
+In order to create required hardware and software for the project this project will utilize:
+
+- general knowledge of Linux (both application and kernel level)
+- understanding of Yocto build system
+- dynamic LKM support (for IODMA driver)
 
 None of the code from ECEA Embedded Linux Courses will be reused.
 
 # New Content
 
-*TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.*
+This project will require:
+
+* defining at least 2 hardware configurations (platforms with different devices to allow software emulation) 
+* creating embedded Linux distribution that supports them (U-Boot, custom device tree, ext4 rootfs image)
+* Creating (hopefully) user-space IODMA driver to interact with our hardware implementation of Neural Network
+* Creating custom application to perform inference and throughput tests
+* **Nice to have** Use MIPI CSI-2 5Mp camera to capture images for inference
 
 # Shared Material
 
@@ -50,17 +85,21 @@ I do not plan to reuse any coursework for completing this project.
 
 # Source Code Organization
 
-*TBD: Modify the content below:*
+Yocto/Petalinux Repository containing "full" platform
 
-*Buildroot or Yocto Repository will be hosted at [TBD]*
+[^1]: Full platform contains almost all hardware features: GPIO, I2C, UART, Network, HDMI, Camera
 
-*ApplicationX code will be hosted in in a repository at [TBD]*
+is hosted at https://github.com/kodachi77/zybo-z7-petalinux
 
-*We request X additional repositories for application Y and Z.*
+MNIST training code, BNN Network creation code is hosted in a repository at https://github.com/kodachi77/zybo-z7-mnist
+
+Fork of FINN project is located at https://github.com/kodachi77/finn
+
+Vivado IP VHDL library will be located at https://github.com/kodachi77/vivado-library
 
 # Team project members:
 
- - kodachi77 - Scrum Master, Product Owner and Development Team
+ - **kodachi77** - Scrum Master, Product Owner and Development Team
 
 # Schedule Page
 
