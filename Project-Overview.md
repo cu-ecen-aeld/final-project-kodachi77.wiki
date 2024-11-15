@@ -21,8 +21,10 @@ feature older versions (2017.x - 2020.x) and are no longer relevant.
 
 # Target Build System
 
-**Yocto** with several custom layers as well as Python build scripts (**Petalinux**) will be used as a build system 
+**Yocto** with several custom layers as well as Python build scripts (**Petalinux** tools from AMD/Xilinx) will be used as a build system 
 for the project.
+
+More info on can be found on [AMD website](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/embedded-software/petalinux-sdk.html)
 
 # Hardware Platform
 
