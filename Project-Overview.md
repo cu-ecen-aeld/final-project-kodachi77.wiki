@@ -16,9 +16,6 @@ system capable of accurately identifying handwritten digits from the MNIST datas
 My goal is to show that even such an outdated hardware platform as Zybo-Z7 can still perform inference
 at the rate of thousands images per second.
 
-Additionally I plan to use relatively new version of Xilinx Vivado (2022.1), because tutorials available online
-feature older versions (2017.x - 2020.x) and are no longer relevant.
-
 ![Zybo Z7 with camera](images/zybo-z7-with-camera.png)
 
 # Target Build System
