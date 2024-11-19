@@ -27,6 +27,8 @@ Please use these status icons for the status column:
 | Sprint 3     | :red_circle:       | kodachi77     | [Test HW-accelerated NN on PYNQ board](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/8) |
 | Sprint 3 | :x: | kodachi77 | Write XRT/OpenCL accelerated application that uses HW NN for inference |
 
+Because I am a single person working on the project all the issues and Wiki pages will be created in this repository.
+
 Better view of the issues can be found [here](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues?q=is%3Aissue+sort%3Acreated-asc)
 
 
