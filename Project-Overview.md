@@ -92,11 +92,7 @@ I do not plan to reuse any coursework for completing this project.
 
 # Source Code Organization
 
-Yocto/Petalinux Repository containing "full" platform
-
-[^1]: Full platform contains almost all hardware features: GPIO, I2C, UART, Network, HDMI, Camera
-
-is hosted at https://github.com/kodachi77/zybo-z7-petalinux
+Yocto/Petalinux Repository containing "full" platform is hosted at https://github.com/kodachi77/zybo-z7-petalinux
 
 MNIST training code, BNN Network creation code is hosted in a repository at https://github.com/kodachi77/zybo-z7-mnist
 
