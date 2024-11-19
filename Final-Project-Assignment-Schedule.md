@@ -23,8 +23,8 @@ Please use these status icons for the status column:
 | Sprint 1 | :heavy_check_mark: | kodachi77 | [Modify Digilent Vivado library to support Vivado 2022.1](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/6) |
 | Sprint 2     | :heavy_check_mark:       | kodachi77     | [Train NN and run it through FINN compiler](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/4) |
 | Sprint 2     | :heavy_check_mark:       | kodachi77     | [Add support of Zybo-Z7 to FINN compiler](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/5) |
-| Sprint 3 | :x: | kodachi77 | [Add Zybo-Z7 support to PYNQ project](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/7) |
-| Sprint 3     | :x:       | kodachi77     | [Test HW-accelerated NN on PYNQ board](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/8) |
+| Sprint 3 | :heavy_plus_sign: | kodachi77 | [Add Zybo-Z7 support to PYNQ project](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/7) |
+| Sprint 3     | :red_circle:       | kodachi77     | [Test HW-accelerated NN on PYNQ board](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/8) |
 | Sprint 3 | :x: | kodachi77 | Write XRT/OpenCL accelerated application that uses HW NN for inference |
 
 Better view of the issues can be found [here](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues?q=is%3Aissue+sort%3Acreated-asc)
