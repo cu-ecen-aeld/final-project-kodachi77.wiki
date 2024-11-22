@@ -25,6 +25,9 @@ for the project.
 
 More info on Petalinux can be found on [AMD website](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/embedded-software/petalinux-sdk.html)
 
+Yocto will be configured to use Digilent-supplied modifications to Linux and U-Boot. 
+See https://github.com/Digilent/linux-digilent and https://github.com/Digilent/u-boot-digilent.
+
 # Hardware Platform
 
 [Zybo Z7-20](https://digilent.com/reference/programmable-logic/zybo-z7/start) development board from Vivado will be used. The Zybo Z7-20 development board by Digilent is a versatile, low-cost platform designed for embedded processing and digital circuit development, especially well-suited for applications like image processing, digital signal processing, and embedded systems projects. Here’s an overview of the main hardware features:
@@ -66,9 +69,11 @@ Apart from common knowledge of main neural network architectures for image recog
 
 In order to create required hardware and software for the project this project will utilize:
 
-- general knowledge of Linux (both application and kernel level)
-- understanding of Petalinux/Yocto build system
-- dynamic LKM support (for IODMA driver)
+* general knowledge of Linux (both application and kernel level)
+* understanding of Petalinux/Yocto build system (adding layers, applying patches)
+* creating/debugging device trees
+* debugging u-boot issues
+* dynamic LKM support (for IODMA driver)
 
 None of the code from ECEA Embedded Linux Courses will be reused.
 
@@ -79,7 +84,6 @@ This project will require:
 * defining at least 2 hardware configurations (platforms with different peripherals). Two platforms are will be used as follows:
   * "Full" platform - runs on actual hardware
   * "Simple" - allows software and hardware emulation
-
 * creating embedded Linux distributions that support these platforms
 * creating (hopefully) user-space IODMA driver to interact with our hardware implementation of neural network
 * creating custom application to perform inference and throughput tests
@@ -92,7 +96,9 @@ I do not plan to reuse any coursework for completing this project.
 
 # Source Code Organization
 
-Yocto/Petalinux Repository containing "full" platform is hosted at https://github.com/kodachi77/zybo-z7-petalinux
+HW/Yocto/Petalinux Repository containing "full" platform is hosted at https://github.com/kodachi77/zybo-z7-petalinux
+
+HW/Yocto/Petalinux Repository containing Vitis development platform is at https://github.com/kodachi77/zybo-z7-vitis
 
 MNIST training code, BNN Network creation code is hosted in a repository at https://github.com/kodachi77/zybo-z7-mnist
 
