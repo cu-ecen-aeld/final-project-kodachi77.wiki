@@ -76,6 +76,7 @@ For this project several open-source projects will be used:
 2. **Vivado Library** - Contains IP cores and interface definitions compatible with Xilinx Vivado IP Catalog - https://github.com/digilent/vivado-library. This project is also forked by me to fix synthesis errors and make it Vivado 2022 compatible.
 3. **PyTorch** (see https://pytorch.org/) will be used for Neural network training.
 4. **Brevitas** - PyTorch library for neural network quantization - https://github.com/Xilinx/brevitas
+5. PYNQ Zybo Z7-20 - Guide to build PYNQ-compatible image for Zybo Z7-20 - https://github.com/gabrielpgagne/pynq-zybo-z720
 
 # Previously Discussed Content
 
