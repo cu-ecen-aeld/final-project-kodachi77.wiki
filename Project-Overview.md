@@ -30,7 +30,7 @@ See https://github.com/Digilent/linux-digilent and https://github.com/Digilent/u
 
 # Hardware Platform
 
-[Zybo Z7-20](https://digilent.com/reference/programmable-logic/zybo-z7/start) development board from Vivado will be used. The Zybo Z7-20 development board by Digilent is a versatile, low-cost platform designed for embedded processing and digital circuit development, especially well-suited for applications like image processing, digital signal processing, and embedded systems projects. Here’s an overview of the main hardware features:
+[Zybo Z7-20](https://digilent.com/reference/programmable-logic/zybo-z7/start) development board from Vivado will be used. The Zybo Z7-20 development board by Digilent is a versatile, low-cost platform designed for embedded processing and digital circuit development, especially well-suited for applications like image processing, digital signal processing, and embedded systems projects. Hereâ€™s an overview of the main hardware features:
 
 | Feature                 | Details                                                    |
 | ----------------------- | ---------------------------------------------------------- |
@@ -52,7 +52,7 @@ See https://github.com/Digilent/linux-digilent and https://github.com/Digilent/u
 
 Hardware will be sourced by myself.
 
-# Architecture Overview
+# Project Goal and Motivation
 
 Our custom system architecture is presented below:
 
