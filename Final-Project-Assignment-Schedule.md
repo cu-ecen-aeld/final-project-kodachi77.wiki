@@ -29,7 +29,7 @@ Please use these status icons for the status column:
 
 Because I am a single person working on the project all the issues and Wiki pages will be created in this repository.
 
-Better view of the issues can be found [here](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues?q=is%3Aissue+sort%3Acreated-asc)
+Better view of the issues can be found [here](https://github.com/users/kodachi77/projects/1/views/1)
 
 
 
