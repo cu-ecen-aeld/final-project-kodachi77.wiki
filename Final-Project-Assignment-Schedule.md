@@ -31,7 +31,6 @@ Better view of the issues can be found in the [project schedule](https://github.
 | Sprint 3 | :heavy_check_mark: | kodachi77 | [Improve performance of NN IP and test on Zybo Z7](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/9) |
 | Sprint 4 | :heavy_check_mark: | kodachi77 | [Create Vitis Platform for Zybo-Z7](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/14) |
 | Sprint 4 | :heavy_check_mark: | kodachi77 | [Add Image capture and image segmentation to MNIST recognition app](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/11) |
-| Sprint 4| :heavy_check_mark: | kodachi77 | [Add Image capture and image segmentation to MNIST recognition app](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/11) |
 | Sprint 4 | :heavy_check_mark: | kodachi77 | [Create end-2-end Demo app that uses inference on HW](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/16) |
 
 
