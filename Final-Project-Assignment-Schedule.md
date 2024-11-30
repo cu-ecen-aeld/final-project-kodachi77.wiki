@@ -34,7 +34,10 @@ Better view of the issues can be found in the [project schedule](https://github.
 | Sprint 4| :heavy_check_mark: | kodachi77 | [Add Image capture and image segmentation to MNIST recognition app](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/11) |
 | Sprint 4 | :heavy_check_mark: | kodachi77 | [Create end-2-end Demo app that uses inference on HW](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/16) |
 
-Table below contains issues created as a part of backlog:
+
+## Future work
+
+Table below contains issues created as a part of future work:
 
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
