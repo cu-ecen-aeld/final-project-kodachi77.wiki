@@ -33,6 +33,11 @@ Better view of the issues can be found in the [project schedule](https://github.
 | Sprint 4 | :heavy_check_mark: | kodachi77 | [Add Image capture and image segmentation to MNIST recognition app](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/11) |
 | Sprint 4| :heavy_check_mark: | kodachi77 | [Add Image capture and image segmentation to MNIST recognition app](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/11) |
 | Sprint 4 | :heavy_check_mark: | kodachi77 | [Create end-2-end Demo app that uses inference on HW](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/16) |
+
+Table below contains issues created as a part of backlog:
+
+| Target Milestone | Status             | Owner            | Issue Link       |
+| ---------------- | -------------      | ---------------- | ---------------- |
 | Backlog | :x: | kodachi77 | [Make HW accelerated app run in HW in Vitis Platform](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/15) |
 | Backlog | :red_circle: | kodachi77 | [Write XRT/OpenCL accelerated application that uses HW NN for inference](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/10) |
 | Backlog | :x: | kodachi77 | [Optimize Vitis platform - Hardware](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/12) |
