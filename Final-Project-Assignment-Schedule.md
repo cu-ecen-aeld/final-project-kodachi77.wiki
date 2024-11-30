@@ -26,9 +26,12 @@ Please use these status icons for the status column:
 | Sprint 3 | :heavy_check_mark: | kodachi77 | [Add Zybo-Z7 support to PYNQ project](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/7) |
 | Sprint 3     | :heavy_check_mark:       | kodachi77     | [Test HW-accelerated NN on PYNQ board](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/8) |
 | Sprint 3 | :heavy_check_mark: | kodachi77 | [Improve performance of NN IP and test on Zybo Z7](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/9) |
-| Sprint 4 | :heavy_plus_sign: | kodachi77 | [Create Vitis Platform for Zybo-Z7](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/14) |
-| Sprint 4 | :red_circle: | kodachi77 | [Write XRT/OpenCL accelerated application that uses HW NN for inference](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/10) |
-| Backlog | :x: | kodachi77 | [Add Image capture and image segmentation to MNIST recognition app](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/11) |
+| Sprint 4 | :heavy_check_mark: | kodachi77 | [Create Vitis Platform for Zybo-Z7](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/14) |
+| Sprint 4 | :heavy_check_mark: | kodachi77 | [Add Image capture and image segmentation to MNIST recognition app](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/11) |
+| Sprint 4| :heavy_check_mark: | kodachi77 | [Add Image capture and image segmentation to MNIST recognition app](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/11) |
+| Sprint 4 | :heavy_check_mark: | kodachi77 | [Create end-2-end Demo app that uses inference on HW](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/16) |
+| Backlog | :x: | kodachi77 | [Make HW accelerated app run in HW in Vitis Platform](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/15) |
+| Backlog | :red_circle: | kodachi77 | [Write XRT/OpenCL accelerated application that uses HW NN for inference](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/10) |
 | Backlog | :x: | kodachi77 | [Optimize Vitis platform - Hardware](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/12) |
 | Backlog | :x: | kodachi77 | [Perform "clean" integration of Zybo-Z7-20 into PYNQ project](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/13) |
 
