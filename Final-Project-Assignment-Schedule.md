@@ -14,7 +14,7 @@ Please use these status icons for the status column:
 
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
-## Project Backlog
+## Project Tasks
 
 Better view of the issues can be found in the [project schedule](https://github.com/users/kodachi77/projects/1/views/1)
 
