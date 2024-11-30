@@ -15,6 +15,9 @@ Please use these status icons for the status column:
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
+
+Better view of the issues can be found in the [project schedule](https://github.com/users/kodachi77/projects/1/views/1)
+
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark:  | kodachi77      | [Create Hardware For "Full" Zybo-Z7-20 system](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/1) |
@@ -34,7 +37,6 @@ Please use these status icons for the status column:
 | Backlog | :red_circle: | kodachi77 | [Write XRT/OpenCL accelerated application that uses HW NN for inference](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/10) |
 | Backlog | :x: | kodachi77 | [Optimize Vitis platform - Hardware](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/12) |
 | Backlog | :x: | kodachi77 | [Perform "clean" integration of Zybo-Z7-20 into PYNQ project](https://github.com/cu-ecen-aeld/final-project-kodachi77/issues/13) |
-
 
 Because I am a single person working on the project all the issues and Wiki pages will be created in this repository.
 
