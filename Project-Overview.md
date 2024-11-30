@@ -48,7 +48,7 @@ See https://github.com/Digilent/linux-digilent and https://github.com/Digilent/u
 | LEDs, Buttons, Switches | 4 LEDs, 4 Buttons, 4 Switches                              |
 | Debugging               | USB-JTAG, USB-UART                                         |
 
-[Digilent Pcam 5C](https://digilent.com/shop/pcam-5c-5-mp-fixed-focus-color-camera-module/) will be used as a camera module that is designed around the Omnivision OV5640 5 megapixel (MP) color image sensor. 
+[Digilent Pcam 5C](https://digilent.com/shop/pcam-5c-5-mp-fixed-focus-color-camera-module/) designed around the Omnivision OV5640 5 megapixel (MP) color image sensor or USB camera can be used for capturing images for further processing. 
 
 Hardware will be sourced by myself.
 
@@ -62,7 +62,7 @@ Colored boxes will be developed by me. This includes:
 
 * NN Hardware acceleration IP
 * Python application to perform inference
-* Optional: native application that uses either XRT or OpenCL to run inference.
+* Nice to have: native application that uses either XRT or OpenCL to run inference.
 
 You can visualize project flow as follows:
 
@@ -90,7 +90,7 @@ In order to create required hardware and software for the project this project w
 * understanding of Petalinux/Yocto build system (adding layers, applying patches)
 * creating/debugging device trees
 * debugging u-boot issues
-* dynamic LKM support (for IODMA driver)
+* using IODMA driver for interacting with our neural network.
 
 None of the code from ECEA Embedded Linux Courses will be reused.
 
@@ -100,12 +100,11 @@ This project will require:
 
 * defining at least 2 hardware configurations (platforms with different peripherals). Two platforms are will be used as follows:
   * "Full" platform - runs on actual hardware
-  * "Simple" - allows software and hardware emulation
+  * "Vitis" - allows software and hardware emulation
 * creating embedded Linux distributions that support these platforms
-* creating (hopefully) user-space IODMA driver to interact with our hardware implementation of neural network
-* creating custom application to perform inference and throughput tests
+* creating user-space application interacting with IODMA driver which in turn communicates with our hardware implementation of neural network and performs inference and throughput tests
 * **Nice to have** Use MIPI CSI-2 5Mp camera to capture images for inference
-* Alternatively we will serve images via TCP/IP
+* Otherwise we will capture images using USB camera.
 
 # Shared Material
 
